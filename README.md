@@ -1,5 +1,6 @@
 # CorePQC
 Post-Quantum Cryptography & Cryptographic Resilience
+
 Applied Research · Security Engineering · Operational Continuity
 
 **Would every device in your fleet accept a firmware update after a change of signing service?**
